@@ -307,7 +307,7 @@ def main():
     else:
         doc_filename = f"{sanitize_filename(saved_title)}.docx"
         
-    output_dir = os.path.join(os.getcwd(), safe_channel)
+    output_dir = os.path.join(os.getcwd(), "transcripts", safe_channel)
     os.makedirs(output_dir, exist_ok=True)
     
     output_filepath = os.path.join(output_dir, doc_filename)
